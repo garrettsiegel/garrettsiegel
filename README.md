@@ -3,9 +3,8 @@
 
 #### Links:
 - [Website](https://www.garrettsiegel.com)
+- [LinkedIn](https://www.linkedin.com/in/garrettsiegel)
 - [Codepen](https://codepen.io/garrettsiegel/pens/public)
-- [Instagram](https://instagram.com/garrett_siegel_)
 - [Behance](https://www.behance.net/gsiegel)
-- [Bluesky](https://bsky.app/profile/garrettsiegel.com)
 
 - Email - garrett@garrettsiegel.com
