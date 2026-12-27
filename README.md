@@ -1,5 +1,7 @@
 Hi, I'm Garrett. I'm a front-end developer and design engineer with a background in graphic design. Since 2022 I've built interactive stories for ESPN, along with the tools its editors use to make them.
 
+See my work at [garrettsiegel.com](https://garrettsiegel.com).
+
 **Stories I've worked on**
 - [Sports Misery Index](https://www.espn.com/espn/feature/story/_/id/45344992/sports-misery-index): sole developer
 - [They Were All Young](https://www.espn.com/espn/feature/story/_/id/45530969/1988-saints-brotherhood-nfl): sole developer
